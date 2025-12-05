@@ -1,0 +1,69 @@
+.about {
+  text-align: center;
+  margin-top: 100px;
+  padding: 0 60px;
+}
+
+.about h2 {
+  font-size: 34px;
+  font-weight: 800;
+  color: #1d1b3a;
+  margin-bottom: 15px;
+}
+
+.about-text {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 50px;
+}
+
+.about-cards {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 150px;
+  margin-bottom: 50px;
+}
+
+.about-card {
+  width: 260px;
+}
+
+.about-img {
+  margin-bottom: 20px;
+}
+
+.about-card h3 {
+  font-size: 20px;
+  color: #1d1b3a;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.about-card p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.about-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.white-btn {
+  background: white;
+  border: 1px solid #d8d8d8;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.white-btn:hover {
+  background: #f4f4f4;
+}
